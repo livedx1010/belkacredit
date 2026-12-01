@@ -1,0 +1,310 @@
+.getCredit {
+  .container {
+    display: flex;
+    align-items: flex-start;
+    @media screen and (max-width: 990px) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  &__text {
+    width: calc(100% - 400px);
+    @media screen and (max-width: 990px) {
+      width: 100%;
+      margin-bottom: 50px;
+    }
+
+    h1 {
+      margin-bottom: 70px;
+      @media screen and (max-width: 768px) {
+        margin-bottom: 40px;
+      }
+    }
+  }
+
+  &__steps {
+    .box {
+      display: flex;
+      align-items: center;
+      margin-bottom: 50px;
+      @media screen and (max-width: 500px) {
+        align-items: flex-start;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      img {
+        width: 120px;
+        height: 150px;
+        object-fit: contain;
+        margin-right: 45px;
+        @media screen and (max-width: 450px) {
+          width: 90px;
+          height: auto;
+          margin-right: 20px;
+        }
+      }
+
+      .right {
+        width: calc(100% - 165px);
+        max-width: 355px;
+        @media screen and (max-width: 450px) {
+          width: calc(100% - 100px);
+        }
+      }
+
+      h3 {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 150%;
+        margin-bottom: 10px;
+        @media screen and (max-width: 768px) {
+          font-size: 16px;
+        }
+      }
+
+      p {
+        font-size: 16px;
+        line-height: 150%;
+
+        * {
+          font-size: 16px;
+          line-height: 150%;
+        }
+      }
+      .blueUnderline-btn{
+        @media screen and (max-width: 550px){
+          border-bottom: none;
+          text-decoration: underline;
+          width: unset;
+        }
+      }
+    }
+  }
+
+  &__terminal {
+    margin-top: 70px;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 610px;
+
+    h2 {
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 150%;
+      margin-bottom: 50px;
+      width: 100%;
+      @media screen and (max-width: 768px){
+        font-size: 0px;
+        margin-bottom: 10px;
+        &:before{
+          content: attr(data-mobile-title);
+          font-size: 20px;
+          font-weight: 600;
+          line-height: 1.5;
+        }
+      }
+    }
+
+    img {
+      display: block;
+      width: 120px;
+      margin-right: 50px;
+      height: auto;
+      @media screen and (max-width: 768px){
+        display: none;
+      }
+    }
+
+    &-text {
+      width: calc(100% - 170px);
+      @media screen and (max-width: 768px){
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      h3 {
+        font-weight: bold;
+        font-size: 16px;
+        line-height: 150%;
+        margin-bottom: 20px;
+        @media screen and (max-width: 768px){
+          display: none;
+        }
+      }
+
+      ol {
+        padding-left: 20px;
+      }
+
+      li {
+        font-size: 16px;
+        line-height: 150%;
+        list-style: decimal;
+        margin-bottom: 20px;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        &::marker {
+          font-weight: bold;
+          font-size: 16px;
+          line-height: 150%;
+        }
+      }
+
+      .logo-row {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        @media screen and (max-width: 768px){
+          order: -1;
+          margin-bottom: 40px;
+        }
+
+        img {
+          display: block;
+          width: auto;
+          height: 30px;
+          margin: 30px 30px 0 0;
+          @media screen and (max-width: 768px){
+            margin: 20px 20px 0 0;
+            height: 20px;
+          }
+        }
+      }
+    }
+  }
+
+  &__terms {
+    margin-top: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 640px;
+
+    @media screen and (max-width: 768px){
+      display: none;
+    }
+
+    h2 {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 150%;
+      margin-bottom: 30px;
+      width: 100%;
+    }
+
+    ul {
+      padding-left: 20px;
+      width: calc(50% - 10px);
+    }
+
+    li {
+      font-size: 16px;
+      line-height: 150%;
+      margin-bottom: 20px;
+      list-style: disc;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      &::marker {
+        color: $lightBlue;
+      }
+    }
+  }
+
+  &__acc{
+    max-width: 680px;
+    @media screen and (max-width: 990px){
+      max-width: unset;
+    }
+
+    .acc-title {
+      background: #FFFFFF;
+      box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.2);
+      backdrop-filter: blur(20px);
+      border-radius: 8px;
+      padding: 20px 55px 20px 30px;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 150%;
+      transition: box-shadow 0.4s;
+      cursor: pointer;
+      margin-top: 25px;
+      position: relative;
+      z-index: 2;
+      @media screen and (max-width: 768px){
+        padding: 15px 50px 15px 20px;
+        font-size: 14px;
+      }
+
+      &:first-child {
+        margin-top: 0;
+      }
+
+      &:hover {
+        box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.4);
+      }
+
+      &:before {
+        content: "";
+        position: absolute;
+        right: 22px;
+        top: 50%;
+        transform: translate(-2px, -63%) rotate(45deg);
+        width: 7px;
+        height: 7px;
+        border: 1px solid #2D9CDB;
+        border-left: none;
+        border-top: none;
+        transition: 0.4s;
+        @media screen and (max-width: 768px){
+          right: 15px;
+        }
+      }
+
+      &.open {
+        transform: none !important;
+
+        &:before {
+          transform: translate(0, -20%) rotate(-135deg);
+        }
+      }
+    }
+
+    .acc-body {
+      background: #F2FAFF;
+      box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.2);
+      backdrop-filter: blur(20px);
+      border-radius: 0 0 8px 8px;
+      padding: 30px 30px 20px 30px;
+      margin-top: -10px;
+      display: none;
+    }
+  }
+
+  .mainCalculator__calc {
+    width: 340px;
+    margin-left: auto;
+    box-shadow: 0 0 25px rgba(26, 147, 216, 0.2);
+    border-radius: 8px;
+    @media screen and (max-width: 990px) {
+      width: calc(100% + 20px);
+      max-width: 340px;
+      margin: 0 -10px;
+      left: unset;
+      transform: none;
+    }
+    @media screen and (max-width: 768px){
+
+    }
+  }
+}

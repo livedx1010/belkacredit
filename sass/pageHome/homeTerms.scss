@@ -1,0 +1,194 @@
+.homeTerms {
+  h2 {
+    margin-bottom: 60px;
+  }
+
+  &__slider{
+    width: calc(100% + 20px);
+    margin: 0 -10px;
+    @media screen and (max-width: 768px){
+      width: calc(100% - 10px);
+      margin: 0 0 0 -10px;
+    }
+  }
+  .slick-list{
+    overflow: visible;
+  }
+  .slick-slide{
+    padding: 10px;
+  }
+  &__box {
+    border-radius: 8px 8px 20px 20px;
+    //overflow: hidden;
+    &.short{
+      background: radial-gradient(125% 125% at 85.42% 0%, #85D3FF 0%, #2596D7 100%);
+      box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.2);
+      .tabs__header{
+        p{
+          color: #2D9CDB;
+        }
+      }
+    }
+    &.long{
+      background: radial-gradient(125% 125% at 85.42% 0%, #FFC691 0%, #FFA354 100%);
+      box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.2);
+      .tabs__header{
+        p{
+          color: #FFA95E;
+        }
+      }
+    }
+
+    .top{
+      display: flex;
+      align-items: center;
+      .img{
+        width: 45%;
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        @media screen and (max-width: 768px){
+          padding: 20px;
+          width: 100px;
+        }
+        img{
+          width: auto;
+          max-width: 100%;
+          height: 154px;
+          object-fit: contain;
+          @media screen and (max-width: 1100px){
+            height: 115px;
+          }
+          @media screen and (max-width: 768px){
+            height: 62px;
+          }
+        }
+      }
+      .right{
+        width: 55%;
+        @media screen and (max-width: 768px){
+          width: calc(100% - 100px);
+        }
+        h3{
+          font-weight: 600;
+          font-size: 36px;
+          line-height: 150%;
+          color: #FFFFFF;
+          @media screen and (max-width: 1100px){
+            font-size: 26px;
+          }
+          @media screen and (max-width: 768px){
+            font-size: 24px;
+          }
+        }
+        p{
+          font-size: 16px;
+          line-height: 150%;
+          color: #FFFFFF;
+          @media screen and (max-width: 1100px){
+            font-size: 14px;
+          }
+        }
+      }
+    }
+    .tabs{
+      &__header{
+        display: flex;
+        margin-bottom: -10px;
+        p{
+          background: rgba(255, 255, 255, 0.7);
+          backdrop-filter: blur(15px);
+          border-radius: 8px 8px 0 0;
+          width: 50%;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 120%;
+          padding: 16px 10px 26px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: 0.4s;
+          cursor: pointer;
+          @media screen and (max-width: 768px){
+            font-size: 14px;
+            padding: 10px 10px 20px;
+          }
+          &.active{
+            background: white;
+          }
+        }
+      }
+      &__body{
+        position: relative;
+        z-index: 2;
+        .tab{
+          display: none;
+          background: white;
+          padding: 30px 30px 50px;
+          border-bottom-left-radius: 8px;
+          border-bottom-right-radius: 8px;
+          @media screen and (max-width: 768px){
+            padding: 15px;
+          }
+          &.active{
+            display: block;
+            &:nth-child(1){
+              border-top-right-radius: 8px;
+            }
+            &:nth-child(2){
+              border-top-left-radius: 8px;
+            }
+          }
+
+          &__top{
+            display: flex;
+            justify-content: space-between;
+            @media screen and (max-width: 1100px){
+              flex-wrap: wrap;
+              .box{
+                width: 50%;
+                margin-bottom: 10px;
+              }
+            }
+          }
+          &__main{
+            .label{
+              margin-top: 30px;
+              @media screen and (max-width: 1100px){
+                &:first-child{
+                  margin-top: 20px;
+                }
+              }
+              @media screen and (max-width: 768px){
+                margin-top: 10px;
+                &:first-child{
+                  margin-top: 0;
+                }
+              }
+            }
+          }
+        }
+        p{
+          font-size: 14px;
+          line-height: 17px;
+          @media screen and (max-width: 768px){
+            font-size: 12px;
+            line-height: 1.3;
+          }
+          &.label{
+            font-size: 12px;
+            line-height: 15px;
+            color: #A0ABC1;
+            margin-bottom: 5px;
+            @media screen and (max-width: 768px){
+              font-size: 10px;
+              line-height: 1.5;
+              margin-bottom: 2px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

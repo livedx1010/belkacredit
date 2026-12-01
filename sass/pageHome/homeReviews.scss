@@ -1,0 +1,169 @@
+.homeReviews {
+  h2 {
+    margin-bottom: 30px;
+    @media screen and (max-width: 768px){
+      margin-bottom: 10px;
+    }
+  }
+
+  &__slider {
+    width: calc(100% + 40px);
+    margin: 0 -20px;
+    @media screen and (max-width: 768px){
+      width: 100%;
+      margin: 0 0 0 -10px;
+    }
+  }
+
+  .slick-list {
+    padding: 60px 0px !important;
+    @media screen and (max-width: 768px){
+      padding: 20px 0!important;
+      overflow: visible;
+    }
+  }
+
+  .slick-slide {
+    padding: 0 20px;
+    @media screen and (max-width: 768px){
+      padding: 0 10px;
+    }
+    @media screen and (min-width: 769px){
+      .box{
+        width: 140%!important;
+        position: relative;
+        left: 50%;
+        transform: translate(-50%,0) scale(0.72)!important;
+      }
+    }
+  }
+
+  .slick-center {
+    .box {
+      z-index: 3;
+      opacity: 1;
+      pointer-events: auto;
+      @media screen and (min-width: 769px){
+        transform: translate(-50%,0) scale(1) translateZ(0)!important;
+      }
+    }
+  }
+
+  .slick-arrow {
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(125% 125% at 85.42% 0%, #85D3FF 0%, #2596D7 100%);
+    box-shadow: 0px 5.22951px 10.459px rgba(59, 164, 223, 0.5);
+    top: 50%;
+    z-index: 10;
+    border-radius: 99px;
+    transition: 0.4s;
+    @media screen and (max-width: 768px){
+      display: none!important;
+    }
+
+    &:before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 22px;
+      height: 12px;
+      background-image: url("../img/arrow-left.svg");
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      transition: 0.4s;
+    }
+
+    &.slick-prev {
+      left: 29%;
+      transform: translate(-50%, -50%);
+    }
+
+    &.slick-next {
+      right: 29%;
+      transform: translate(50%, -50%);
+
+      &:before {
+        transform: translate(-50%, -50%) rotate(180deg);
+      }
+    }
+  }
+
+  .box {
+    padding: 28.6px 35.79px;
+    background: #FFFFFF;
+    box-shadow: 0px 0px 26px rgba(26, 147, 216, 0.2);
+    backdrop-filter: blur(20px);
+    border-radius: 8px;
+    position: relative;
+    will-change: transform;
+    transition: 0.4s;
+    opacity: 0.5;
+    pointer-events: none;
+    backface-visibility: hidden;
+
+    @media screen and (max-width: 1024px){
+      padding: 20px;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      @media screen and (max-width: 768px){
+        margin-bottom: 15px;
+      }
+
+      .name {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 150%;
+        @media screen and (max-width: 768px){
+          font-size: 16px;
+        }
+      }
+
+      .date {
+        font-size: 14px;
+        line-height: 150%;
+        color: #A0ABC1;
+        @media screen and (max-width: 768px){
+          font-size: 12px;
+        }
+      }
+    }
+
+    .comment {
+      p, span {
+        font-size: 14px;
+        line-height: 150%;
+      }
+
+      .last-text {
+        display: none;
+      }
+
+      a {
+        font-weight: 600;
+        font-size: 12px;
+        line-height: 150%;
+        color: $lightBlue;
+        border-bottom: 1px dashed $lightBlue;
+      }
+    }
+  }
+
+  .orangeGradient-btn {
+    margin: 30px auto 0;
+    @media screen and (max-width: 768px){
+      margin-top: 10px;
+      max-width: 350px;
+      width: 100%;
+      min-width: unset;
+    }
+  }
+}

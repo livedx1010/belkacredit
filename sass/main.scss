@@ -1,0 +1,84 @@
+@import "includes/fonts";
+@import "includes/settings";
+@import "includes/slick-theme";
+@import "includes/slick";
+
+@import "pageHome/homeAbout";
+@import "pageHome/homeAdvantages";
+@import "pageHome/homeFAQ";
+@import "pageHome/homeOffers";
+@import "pageHome/homeReviews";
+@import "pageHome/homeTerms";
+
+@import "defaults/header";
+@import "defaults/footer";
+@import "defaults/popup";
+
+@import "blocks/error-pages";
+@import "blocks/mainCalculator";
+@import "blocks/pageAbout";
+@import "blocks/getCredit";
+@import "blocks/registration";
+
+.custom-input_money{
+  width: 120px;
+  text-align: center;
+}
+.custom-input_money input{
+  width: 60px!important;
+}
+
+.custom-input_time{
+  width: 120px;
+  text-align: center;
+}
+.custom-input_time input{
+  width: 29px!important;
+}
+.slider-text{
+  font-weight: 600;
+  font-size: 18px;
+}
+.mainCalculator__calc-top{
+  opacity: .1;
+}
+.mainCalculator__calc-main{
+  opacity: .1;
+}
+.mainCalculator__calc-top button{
+  padding: 15px 15px 30px;
+  margin-bottom: -15px;
+  color: #2d9cdb;
+  font-size: 16px;
+  transition: .4s;
+  background: #e2f2f9;
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  border-radius: 8px 8px 0 0;
+  border: none;
+}
+.mainCalculator__calc-top button.active{
+  background: #fff;
+  pointer-events: none;
+  color: #979fb1;
+}
+.load{
+  opacity: 1;
+}
+.blueUnderline-btn{
+  cursor: pointer;
+}
+.mainCalculator__calc.mainCalculator__calc-mini .mainCalculator__calc-main .slider-row .num-box .custom-input_money{
+  width: 95px;
+}
+.mainCalculator__calc.mainCalculator__calc-mini .mainCalculator__calc-main .slider-row .num-box .custom-input_time{
+  width: 95px;
+}
+.myActive {
+  color: #2D9CDB;
+  border-bottom: solid 2px;
+}
+.header__lang span{
+  padding: 0px;
+  margin: 0 7px;
+}

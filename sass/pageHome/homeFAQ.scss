@@ -1,0 +1,111 @@
+.homeFAQ {
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  h2 {
+    width: 100%;
+    margin-bottom: 60px;
+    @media screen and (max-width: 768px){
+      margin-bottom: 30px;
+    }
+  }
+
+  &__text {
+    width: calc(50% - 10px);
+    @media screen and (max-width: 1200px){
+      width: 550px;
+    }
+    @media screen and (max-width: 850px){
+      width: 100%;
+    }
+  }
+
+  &__img {
+    width: calc(50% - 10px);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    @media screen and (max-width: 1200px){
+      width: calc(100% - 550px);
+      padding: 0 0 0 30px;
+    }
+    @media screen and (max-width: 850px){
+      display: none;
+    }
+
+    img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 100%;
+    }
+  }
+
+  .acc-title {
+    background: #FFFFFF;
+    box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.2);
+    backdrop-filter: blur(20px);
+    border-radius: 8px;
+    padding: 20px 55px 20px 30px;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 150%;
+    transition: box-shadow 0.4s;
+    cursor: pointer;
+    margin-top: 25px;
+    position: relative;
+    z-index: 2;
+    @media screen and (max-width: 768px){
+      padding: 15px 50px 15px 20px;
+      font-size: 14px;
+    }
+
+    &:first-child {
+      margin-top: 0;
+    }
+
+    &:hover {
+      box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.4);
+    }
+
+    &:before {
+      content: "";
+      position: absolute;
+      right: 22px;
+      top: 50%;
+      transform: translate(-2px, -63%) rotate(45deg);
+      width: 7px;
+      height: 7px;
+      border: 1px solid #2D9CDB;
+      border-left: none;
+      border-top: none;
+      transition: 0.4s;
+      @media screen and (max-width: 768px){
+        right: 15px;
+      }
+    }
+
+    &.open {
+      transform: none !important;
+
+      &:before {
+        transform: translate(0, -20%) rotate(-135deg);
+      }
+    }
+  }
+
+  .acc-body {
+    background: #F2FAFF;
+    box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.2);
+    backdrop-filter: blur(20px);
+    border-radius: 0 0 8px 8px;
+    padding: 30px 30px 20px 30px;
+    margin-top: -10px;
+    display: none;
+  }
+}

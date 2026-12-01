@@ -1,0 +1,161 @@
+.popup{
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(50, 63, 100, 0.5);
+  backdrop-filter: blur(20px);
+  .popup-container{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    background: #FFFFFF;
+    box-shadow: 0px 0px 25px rgba(26, 147, 216, 0.2);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &.popup-container-small{
+      width: calc(100% - 20px);
+      max-width: 570px;
+      padding: 50px 100px;
+      max-height: calc(90vh - 70px);
+      overflow: auto;
+      @media screen and (max-width: 630px){
+        padding: 40px 10px 40px;
+        max-height: calc(100vh - 72px);
+        top: calc(50% - 27px);
+        .orangeGradient-btn{
+          width: 100%;
+          margin-top: 20px;
+        }
+      }
+    }
+    &.popup-container-calc{
+      width: 100%;
+      max-width: 1170px;
+      padding: 50px 0;
+      @media screen and (max-width: 1050px){
+        padding: 40px 0;
+      }
+      @media screen and (max-width: 950px){
+        max-width: 500px;
+        padding: 30px 0 40px;
+      }
+      .popup-container-scroll{
+        width: 100%;
+        max-height: calc(90vh - 70px);
+        overflow: auto;
+        padding: 0 80px;
+        @media screen and (max-width: 1050px){
+          padding: 0 20px;
+        }
+        @media screen and (max-width: 950px){
+          max-width: 500px;
+          padding: 0 20px 0;
+        }
+      }
+      .mainCalculator__calc-main{
+        width: 100%;
+        .left{
+          padding-top: 0;
+          padding-bottom: 0;
+          @media screen and (max-width: 950px){
+            padding: 0;
+          }
+          .orangeGradient-btn{
+            margin: 0 auto;
+          }
+          .slider-row .num-box input{
+            @media screen and (max-width: 950px){
+              width: 100px;
+            }
+          }
+        }
+        .right{
+          padding-top: 0;
+          padding-bottom: 0;
+          @media screen and (max-width: 950px){
+            padding: 20px 0 0;
+          }
+        }
+      }
+    }
+  }
+  h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    line-height: 1.5;
+    font-weight: 600;
+    @media screen and (max-width: 768px){
+      font-size: 20px;
+    }
+
+    &.edoc-h2{
+      font-size: 20px;
+      margin-bottom: 0;
+      @media screen and (max-width: 768px){
+        font-size: 16px;
+      }
+    }
+  }
+  .orangeGradient-btn{
+    margin-top: 30px;
+  }
+  .blueUnderline-btn{
+    margin-top: 20px;
+  }
+  .exit-btn{
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    right: 13px;
+    top: 13px;
+    @media screen and (max-width: 950px){
+      right: 5px;
+      top: 5px;
+    }
+    &:before{
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%,-50%) rotate(45deg);
+      width: 2px;
+      height: 20px;
+      background: #A0ABC1;
+      transition: 0.4s;
+      @media screen and (max-width: 950px){
+        height: 15px;
+      }
+    }
+    &:after{
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%,-50%) rotate(-45deg);
+      width: 2px;
+      height: 20px;
+      background: #A0ABC1;
+      transition: 0.4s;
+      @media screen and (max-width: 950px){
+        height: 15px;
+      }
+    }
+    &:hover{
+      &:before{
+        background: $lightBlue;
+      }
+      &:after{
+        background: $lightBlue;
+      }
+    }
+  }
+}
